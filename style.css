@@ -1,0 +1,95 @@
+body {
+  background: #F3E8EE;
+  color: #729B79;
+  font-family: "DM Serif Text", serif;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+h1, h2, h3, h4 {
+  font-family: "DM Serif Text", serif;
+}
+
+h1 {
+  color: #2E2C2F;
+  font-size: 32px;
+  font-weight: 900;
+}
+
+h2 {
+  color: #475B63;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+h3 {
+  color: #475B63;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+h4 {
+  color: #475B63;
+  font-size: 18px;
+  font-weight: 900;
+}
+/* Page container */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Main page container */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Section spacing */
+section {
+  margin-bottom: 35px;
+}
+
+/* Image formatting */
+.profile-photo {
+  width: 300px;
+  border-radius: 12px;
+  display: block;
+  margin: 20px 0;
+}
+
+/* Social links box */
+.social-box {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-top: 30px;
+}
+
+.social-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-box li {
+  margin-bottom: 12px;
+}
+
+.social-box a {
+  text-decoration: none;
+  color: #475B63;
+  font-weight: 700;
+}
+
+.social-box a:hover {
+  color: #2E2C2F;
+}
